@@ -8,4 +8,4 @@
 - Just refork & redeploy (delete your fork & fork again, then deploy)
 
 # NOTE:
-- In [README.md](https://github.com/breakdowns/slam-mirrorbot/blob/master/README.md) already said *DEAD REPO AND NO MORE UPDATE* if you got any bug/issue, you should fix it by yourself
+- In [README.md](https://github.com/breakdowns/slam-mirrorbot/blob/master/README.md) already said **DEAD REPO AND NO MORE UPDATE** if you got any bug/issue, you should fix it by yourself
