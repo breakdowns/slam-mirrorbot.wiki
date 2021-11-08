@@ -50,7 +50,7 @@
 ## NOTE
 - Don't change/edit variables from Heroku if you want to change/edit do it in `config.env` from your gist, after it just restart your Heroku app.
 - Got app suspended? Just redeploy with same app name.
-- In [README.md](https://github.com/breakdowns/slam-mirrorbot/blob/master/README.md) already said *DEAD REPO AND NO MORE UPDATE* if you got any bug/issue, you should fix it by yourself.
+- In [README.md](https://github.com/breakdowns/slam-mirrorbot/blob/master/README.md) already said **DEAD REPO AND NO MORE UPDATE** if you got any bug/issue, you should fix it by yourself.
 
 ## Credits
 - [`AkhileshNS`](https://github.com/AkhileshNS) for Github Workflow method to deploy Heroku app
